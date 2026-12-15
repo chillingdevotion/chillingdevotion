@@ -9,3 +9,5 @@
 <a href="https://www.last.fm/user/rapateradance">
   <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rapateradance&amp;count=1&amp;width=300&amp;radius=16&amp;header=0&amp;logo=0&amp;username=0&amp;avatar=0&amp;footer=stats&amp;loved=between&amp;bg_color=0d1117" alt="Last.fm recently played" width="300" />
 </a>
+
+![](https://64.media.tumblr.com/225fbdb4e0a4c95f2ba59153dfa0adc8/e94e4e39ee9a4bba-a4/s400x600/1469de839351d07fc082faf739c882d25789e0b5.gifv)
