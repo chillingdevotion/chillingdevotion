@@ -1,7 +1,7 @@
 <div align="center">
 
 
-![](https://64.media.tumblr.com/0ba967be716a3187f0e35f9369dfd697/97ad94af8247c7ce-69/s250x400/eb525f7f2234fc7570999560261bd28a1c4f410b.gifv) ‎‎ ![](https://64.media.tumblr.com/dbc3d96c5957136cc5b737dc38255699/e1344a82f8208f59-40/s100x200/ced45cc28bacf1b1af9019bee811fe4954542db7.pnj)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/b093316e-f43b-4b33-a512-7d6f360481f5/dcupzte-09108e1d-8f26-4dee-8d86-a31763c75f9e.gif) ‎‎ ![](https://64.media.tumblr.com/92caf8d8d8bb7eb7c6f677bc51425a2e/7ee4fc261a9d7585-76/s75x75_c1/50b361d4b36e5873faafaeac6694c73c712053d7.gifv)
 
 
 ‎ ‎‎‎ ‎ ‎‎ ‎[**rentry**](https://rentry.co/slashnkill) ‎‎   ‎‎ ‎‎‎  ‎‎ ‎‎‎‎ ‎‎ [**last.fm**](https://www.last.fm/user/rapateradance)‎‎‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎ ‎[**husband ♡**](https://github.com/woundfucking)
