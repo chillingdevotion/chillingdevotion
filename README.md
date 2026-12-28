@@ -1,7 +1,7 @@
 <div align="center">
 
 
-![](https://i.postimg.cc/tghHYMgD/meandher2.jpg) ‎‎ ![](https://sewerwolfx.neocities.org/graphics/graphics/pngs/1red/19.gif)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/63739232-762a-44b2-a948-0d724dedbedb/d2zrall-431025d5-8d3f-466d-8cbe-0e9dbcff729b.png/v1/fill/w_101,h_58,q_80,strp/gambit_rogue_stamp_by_saintjoanoftheroses_d2zrall-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTgiLCJwYXRoIjoiL2YvNjM3MzkyMzItNzYyYS00NGIyLWE5NDgtMGQ3MjRkZWRiZWRiL2QyenJhbGwtNDMxMDI1ZDUtOGQzZi00NjZkLThjYmUtMGU5ZGJjZmY3MjliLnBuZyIsIndpZHRoIjoiPD0xMDEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.4OIOl9_DWYRkmcELt3m-nehrtMnUrGI91Kh21GGwAmI) ‎‎ ![](https://sewerwolfx.neocities.org/graphics/graphics/pngs/1red/19.gif)
 
 
 ‎ ‎‎‎ ‎ ‎‎ ‎[**rentry**](https://rentry.co/slashnkill) ‎‎   ‎‎ ‎‎‎  ‎‎ ‎‎‎‎ ‎‎ [**last.fm**](https://www.last.fm/user/rapateradance)‎‎‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎ ‎[**wife ♡**](https://github.com/woundfucking)
