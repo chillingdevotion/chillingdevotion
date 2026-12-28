@@ -1,7 +1,7 @@
 <div align="center">
 
 
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4013fad2-1e42-4fbc-8fbc-87f38ea59b11/d2oklux-4488a888-22cc-43fe-8804-739e59212b31.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi80MDEzZmFkMi0xZTQyLTRmYmMtOGZiYy04N2YzOGVhNTliMTEvZDJva2x1eC00NDg4YTg4OC0yMmNjLTQzZmUtODgwNC03MzllNTkyMTJiMzEuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.eVIa4S0O0lg8jzV-dD56syv-dJOC7e4nRReDibWdDlE) ‎‎ ![](https://sewerwolfx.neocities.org/graphics/graphics/pngs/1red/19.gif)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/04503968-197c-424a-b812-5b5e659ad7dd/d91sp3w-e4e05ceb-90b6-4a71-9861-6aab3c51b42c.png/v1/fill/w_50,h_47,q_80,strp/x_men_gif_rogue_by_dottypurrs_d91sp3w-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDciLCJwYXRoIjoiL2YvMDQ1MDM5NjgtMTk3Yy00MjRhLWI4MTItNWI1ZTY1OWFkN2RkL2Q5MXNwM3ctZTRlMDVjZWItOTBiNi00YTcxLTk4NjEtNmFhYjNjNTFiNDJjLnBuZyIsIndpZHRoIjoiPD01MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.AKm7eEQKML2RZF4IAhUrZEwXf5syjBN445tfYXcNjDw) ‎‎ ![](https://sewerwolfx.neocities.org/graphics/graphics/pngs/1red/19.gif)
 
 
 ‎ ‎‎‎ ‎ ‎‎ ‎[**rentry**](https://rentry.co/slashnkill) ‎‎   ‎‎ ‎‎‎  ‎‎ ‎‎‎‎ ‎‎ [**last.fm**](https://www.last.fm/user/rapateradance)‎‎‎‎ ‎‎ ‎‎ ‎ ‎‎ ‎ ‎[**wife ♡**](https://github.com/woundfucking)
